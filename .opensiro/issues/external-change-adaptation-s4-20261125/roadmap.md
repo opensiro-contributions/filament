@@ -1,66 +1,75 @@
-# Filament — prospective external-change adaptation
+# Filament — reconciled existing Roadmap
+
 ## Identity and pins
 - Receipt contract: proposal-gate
 - Original repository: invertibleMatrix/filament
-- Original HEAD: 90cf0c20f3fd2d55a73994963427f2fd2532b970
-- Observed at: 2026-11-25
-- Accepted Index assessment: https://github.com/opensiro/vsm-harness-index/blob/7abafd36dd9216d94e795dac9e6030bc0e8e56a6/assessments/fi/filament.md
-- Accepted Index commit: 7abafd36dd9216d94e795dac9e6030bc0e8e56a6
-- Accepted assessment blob SHA: 57cae90a39420244c4268dd4b64bf3af6648ed0c
-- Accepted review ref: 90cf0c20f3fd2d55a73994963427f2fd2532b970
-- Accepted reviewed at: 2026-11-24
+- Original HEAD: 380c620ba6cc037c39c2d994dfb55a2a5478649f
+- Observed at: 2026-12-08
+- Accepted Index assessment: https://github.com/opensiro/vsm-harness-index/blob/ac52a10a90a6a2cecc60ca17ada0c6c9d219a124/assessments/fi/filament.md
+- Accepted Index commit: ac52a10a90a6a2cecc60ca17ada0c6c9d219a124
+- Accepted assessment blob SHA: c2647068298e07aba74f041a412645b371a80190
+- Accepted review ref: 380c620ba6cc037c39c2d994dfb55a2a5478649f
+- Accepted reviewed at: 2026-12-08
 - Accepted Profile version: 0.2.4
 - Accepted Methodology version: 0.3.8
-- System in focus: one native coding chat, graph, workers and beside-team; Space watcher serving that chat, not external clients, other projects or business governance.
-- Repository-wide source map: https://github.com/invertibleMatrix/filament/blob/90cf0c20f3fd2d55a73994963427f2fd2532b970/docs/ARCHITECTURE.md covers core/services/adapters/app/API/UI/desktop; reviewed map, configuration, targeted runtime paths, guide, native tests/CI and contribution policy at unchanged accepted HEAD, not exhaustive line-by-line or executed review.
+- Accepted VSM vector: S1=A · S2=A · S3=A(P) · S3*=A · S4=— · S5=—
+- Assessment freshness source HEAD: 380c620ba6cc037c39c2d994dfb55a2a5478649f
+- Assessment source relevance: NO_MATERIAL_DRIFT
+- Assessment source evidence: Same pinned assessed source https://github.com/invertibleMatrix/filament/commit/380c620ba6cc037c39c2d994dfb55a2a5478649f (current default HEAD 380c620ba6cc037c39c2d994dfb55a2a5478649f); no intervening source change.
+- System in focus: One native coding chat, task graph, workers, linked Bug Hunter and supervisor in the installed application; not external clients, unrelated projects or business governance.
+- Repository-wide source map: Scope-preserving synchronization against accepted six-function assessment https://github.com/opensiro/vsm-harness-index/blob/ac52a10a90a6a2cecc60ca17ada0c6c9d219a124/assessments/fi/filament.md; source-native targeted recheck of ownership and original feedback, not a fresh exhaustive whole-repository search. Original source at https://github.com/invertibleMatrix/filament/tree/380c620ba6cc037c39c2d994dfb55a2a5478649f; relevant paths [src/app/routines.js](https://github.com/invertibleMatrix/filament/blob/380c620ba6cc037c39c2d994dfb55a2a5478649f/src/app/routines.js); [src/app/watchers/packet.js](https://github.com/invertibleMatrix/filament/blob/380c620ba6cc037c39c2d994dfb55a2a5478649f/src/app/watchers/packet.js); [src/app/watchers/guidance.js](https://github.com/invertibleMatrix/filament/blob/380c620ba6cc037c39c2d994dfb55a2a5478649f/src/app/watchers/guidance.js); [src/app/agent/graph-runner.js](https://github.com/invertibleMatrix/filament/blob/380c620ba6cc037c39c2d994dfb55a2a5478649f/src/app/agent/graph-runner.js); [src/core/task-graph.js](https://github.com/invertibleMatrix/filament/blob/380c620ba6cc037c39c2d994dfb55a2a5478649f/src/core/task-graph.js); [src/services/agent-cards.js](https://github.com/invertibleMatrix/filament/blob/380c620ba6cc037c39c2d994dfb55a2a5478649f/src/services/agent-cards.js); [src/app/threads.js](https://github.com/invertibleMatrix/filament/blob/380c620ba6cc037c39c2d994dfb55a2a5478649f/src/app/threads.js); [src/core/card-picks.js](https://github.com/invertibleMatrix/filament/blob/380c620ba6cc037c39c2d994dfb55a2a5478649f/src/core/card-picks.js). Prior source survey retained via https://github.com/opensiro-contributions/filament/blob/9e77d5285d1825b308315b303a1b51ddb45c3c5b/.opensiro/issues/external-change-adaptation-s4-20261125/roadmap.md.
+
 ## Rights and authority
-Apache-2.0 LICENSE/NOTICE; vendor notices separate. https://github.com/invertibleMatrix/filament/blob/90cf0c20f3fd2d55a73994963427f2fd2532b970/CONTRIBUTING.md permits non-core proposals, large changes issue-first; PR npm test/typecheck and honest app-check reporting. Idea form no human checkbox. No CLA/DCO/AI prohibition found in bounded policy/form scan, not proof none exists. Siro VM node/npm absent; NOT_RUN. Verified fork and push rights. No product or posting consent.
+Apache-2.0 per current original repository metadata; exact parent and push permission verified; ACTIVE/ALLOW at meta 9e77d5285d1825b308315b303a1b51ddb45c3c5b. Prior contributor/formality review is historical; no current public consent or implementation authorization sought. No change to product branch, original Issue, fork Issue, existing publication receipt or draft.
+
 ## Existing work / overlap
-Five original open Issues, zero all-state PRs, Discussions disabled. #2/#3 concrete provider errors, #5 current worker budgets, #4 assignment display, #1 multi-root. Comments #1/#2 discuss existing multi-project support and compatibility fix, not S4. https://github.com/invertibleMatrix/filament/issues/3 https://github.com/invertibleMatrix/filament/issues/5
-External watchers wake run or notify person; guide restricted to chat triggers: https://github.com/invertibleMatrix/filament/blob/90cf0c20f3fd2d55a73994963427f2fd2532b970/src/core/routines.js#L445-L460 and https://github.com/invertibleMatrix/filament/blob/90cf0c20f3fd2d55a73994963427f2fd2532b970/src/app/watchers/guidance.js#L130-L145. Manual prompt/task graph is baseline; no equivalent scoped future decision/return established.
+Historical proposal at [prior canonical receipt](https://github.com/opensiro-contributions/filament/blob/9e77d5285d1825b308315b303a1b51ddb45c3c5b/.opensiro/issues/external-change-adaptation-s4-20261125/roadmap.md), prior [Human](https://github.com/opensiro-contributions/filament/blob/9e77d5285d1825b308315b303a1b51ddb45c3c5b/.opensiro/issues/external-change-adaptation-s4-20261125/issue.md) and [AI](https://github.com/opensiro-contributions/filament/blob/9e77d5285d1825b308315b303a1b51ddb45c3c5b/.opensiro/issues/external-change-adaptation-s4-20261125/constructor-sufficiency.md). Existing original [Issue](https://github.com/invertibleMatrix/filament/issues/8) is open at readback on 2026-12-08. [Maintainer feedback](https://github.com/invertibleMatrix/filament/issues/8#issuecomment-7332496078): Maintainer says watchers already wake the chat and trigger graph replanning; no implementation or new demand inferred. Historical publication/drafts are immutable evidence, not the current proposal. Current Index re-review https://github.com/opensiro/vsm-harness-index/issues/3726, merged PR https://github.com/opensiro/vsm-harness-index/pull/3916.
+
+Maintainer correctly identifies external watcher -> wake chat -> replan. That closes current S3, not necessarily future capability adaptation; reassessment resolves S4=? to bounded absence. Former beside teams migrated to Bug Hunter threads and supervisor; S3* remains A.
+
 ## Function ownership
-- Accepted VSM vector: S1=A · S2=A · S3=A(P) · S3*=A · S4=? · S5=—
-- S1 disposition: NO_TARGET; native tool loop feedback.
-- S2 disposition: NO_TARGET; graph overlaps, dependencies, checked integration.
-- S3 disposition: DEFER; planner/parent already allocate; #5 adjacent.
-- S3* disposition: NO_TARGET; independent beside-team returns findings.
-- S4 disposition: P0; unresolved watcher composition, concrete native seam, not proven absence.
-- S5 disposition: NO_TARGET; no local ultimate arbitration justified; intent unknown.
-## Capability priority
-- Target transition: S4=? -> S4=C
-- Priority rationale: concrete native watcher/graph seam, plausible bounded external/future closure; S3 already established and S5 beyond scenario.
-- P0: Developer-composed prospective adaptation actor, owner-bound native chat, constrained choice, graph commitment and returned outcome.
-- P1 dependencies: explicit scope, target identity, graph revision/dedup, permissions, privacy, return path and future native tests.
-- P2 optional: NONE
-- Proposed C construction: PROPOSED_C_SUFFICIENT; actor chooses defer/no-change/schedule bounded compatibility evaluation from dated external evidence; native graph commits or rejects within owner grant; S3 schedules; actor receives receipt and eventual result.
-- C sufficiency falsifier: native equivalent, no discretionary choice, advice-only, no effect/feedback or scope violation.
-- Scenario basis: HYPOTHETICAL
+- S1 disposition: A; Native model tool loop; NO_TARGET — existing A/C or scoped parent/bounded absence; no new target in this reconciliation
+- S2 disposition: A; Planner handles overlap and isolated merge/rework; NO_TARGET — existing A/C or scoped parent/bounded absence; no new target in this reconciliation
+- S3 disposition: A(P); Agent planner and owner graph intervention; NO_TARGET — existing A/C or scoped parent/bounded absence; no new target in this reconciliation
+- S3* disposition: A; Bug Hunter read-only linked thread with notify; supervisor corrective feedback; NO_TARGET — existing A/C or scoped parent/bounded absence; no new target in this reconciliation
+- S4 disposition: —; Watchers react to events; no prospective capability loop established; P0 — selected hypothesis
+- S5 disposition: —; No local ultimate arbitration established; NO_TARGET — existing A/C or scoped parent/bounded absence; no new target in this reconciliation
+
 ## Parallel contribution-on-top review
-- Evaluation object: dated future provider API deprecation, not present failure/failover.
-- Existing-work overlap: SHIPPED event packets, watchers, guarded guidance and graph; ISSUE_ONLY current compatibility/budgets; zero PRs.
-- Our on-top contribution: explicit owner-bound same-Space target, typed adaptation choice, constrained revision-checked graph add/keep, receipt and result; no new daemon.
-- Incremental benefit: HYPOTHETICAL; automate bounded future-work commitment and observe disposition instead of manually transferring notice to plan.
-- Decision scope: construction, not adoption or promotion.
-## Implementation options
-Track A external watcher alerts or runs separately; person prompts graph; chat guide limited. Track B extend routine contract, approve target and allowed options; use fenced packet https://github.com/invertibleMatrix/filament/blob/90cf0c20f3fd2d55a73994963427f2fd2532b970/src/app/watchers/packet.js and graph apply/keep https://github.com/invertibleMatrix/filament/blob/90cf0c20f3fd2d55a73994963427f2fd2532b970/src/app/agent/graph-runner.js#L1640-L1667. Store event/task/result correlation. Actor selects prospective option, runtime enforces authorized commitment, planner retains scheduling/integration. No arbitrary graph edits, provider switches, secrets or policy changes. Compare native composition and stop if equivalent.
-- Proposed validation: dated event, two allowed choices, graph receipt and eventual outcome; reject stale rev, wrong target, revoked grant, pause/archive, replay or external client. Baseline unchanged. npm test and npm run typecheck after implementation.
-- Validation state: NOT_RUN
-- Proposal falsifier: no legitimate owner/feedback, advice-only, native equivalent or violated scope.
-## Specification and domain alternatives
-Manual alert-to-task; if native equivalent proven, independent Index reassessment rather than duplicate. Separate experimental fork optional.
-## Cost experiment
-Compare matched manual and constructed task, integration, test, review and maintenance.
-- Cost status: NOT_MEASURED
-## Delivery and publication
+- Evaluation object: Hypothetical future provider API retirement: choose retain/defer/evaluate a compatibility option, commit a bounded future evaluation, return result; do not count mere wake or current repair as S4.
+- Existing-work overlap: Maintainer correctly identifies external watcher -> wake chat -> replan. That closes current S3, not necessarily future capability adaptation; reassessment resolves S4=? to bounded absence. Former beside teams migrated to Bug Hunter threads and supervisor; S3* remains A.
+- Our on-top contribution: Optional explicit prospective decision record tied to dated external evidence and an owner-approved future capability evaluation; reuse watcher and graph, add only decision/commit/return links.
+- Incremental benefit: HYPOTHETICAL: scoped future decision and returned evidence rather than manual transfer; compare native baseline first.
+- Decision scope: Existing case only; construction sufficiency, not product adoption or new outreach.
+
+## Capability priority
+- Priority rationale: Existing assessed S1/S2/S3/S3* paths and legitimate parent or out-of-scope S5 remain unchanged. S4 has an original-specific prospective choice/return seam distinct from present task routing. Retain only the previously scoped S4 hypothesis; do not infer other missing functions.
+- Target transition: S4=— -> S4=C
+- Parent mode witness: NONE
+- P0: Optional explicit prospective decision record tied to dated external evidence and an owner-approved future capability evaluation; reuse watcher and graph, add only decision/commit/return links.
+- P1 dependencies: Pin allowed target, evidence date and alternatives; record choice defer/retain/evaluate; apply a revision-checked graph commitment for a future provider compatibility evaluation; return acceptance and observed outcome to the decision actor.
+- P2 optional: NONE
+- Proposed C construction: Optional explicit prospective decision record tied to dated external evidence and an owner-approved future capability evaluation; reuse watcher and graph, add only decision/commit/return links. Pin allowed target, evidence date and alternatives; record choice defer/retain/evaluate; apply a revision-checked graph commitment for a future provider compatibility evaluation; return acceptance and observed outcome to the decision actor.
+- C sufficiency falsifier: Existing watcher can supply the same prospective choice, durable scoped commitment and later capability feedback without a new interface; or no enforceable return/authority.
+- Scenario basis: HYPOTHETICAL
 - Proposal-stage decision: GO
 - Research disposition: NEEDS_EVIDENCE
+- Proposed validation: Hypothetical future provider API retirement: choose retain/defer/evaluate a compatibility option, commit a bounded future evaluation, return result; do not count mere wake or current repair as S4.
+- Validation state: NOT_RUN
+- Proposal falsifier: Existing watcher can supply the same prospective choice, durable scoped commitment and later capability feedback without a new interface; or no enforceable return/authority.
+
+## Implementation options
+Pin allowed target, evidence date and alternatives; record choice defer/retain/evaluate; apply a revision-checked graph commitment for a future provider compatibility evaluation; return acceptance and observed outcome to the decision actor.
+
+## Specification and domain alternatives
+Reuse current native path before any additional constructor. No new Profile/Skills issue or domain fork warranted by this synchronization.
+
+## Cost experiment
+- Cost status: NOT_MEASURED
+Native and proposed options must be compared on the same task; no measured cost reduction.
+
+## Delivery and publication
 - Result: NEEDS_EVIDENCE
 - External issue: DRAFT — NOT PUBLISHED
-Fork Issues disabled; original Issue history/form and exact consent independently gated. No product code, test, grade or adoption claimed.
-- Publication review source HEAD: 295100e9a0db7553475ea433532c8858dd9fa5e2
-- Publication review action: original_issue
-- Publication review destination: https://github.com/invertibleMatrix/filament
-- Publication review title SHA256: f300865f543625ebc65dcaacc6389b21376b26e6155da6593460e0ddfff22a5b
-- Publication review history SHA256: 397a3d420e047a4d8452d036f107dfd9de5989e67dec525d8ad704cf83a0881e
-- Publication review resolution: NEW_DISTINCT_OUTCOME
-- Publication review rationale: Seven original open Issues, zero PRs and no Discussions at 2026-11-26; #2/#3 immediate API compatibility, #5 present worker budgets, #4 display, #1 multi-root, #6 project-memory isolation and #7 context ceiling. The owner feedback and new issues do not request a prospective external-event graph commitment. No matching prior publication in bounded named archive and native discovery; exact body needed for final check. Proposed user-visible delta is a scoped prospective choice with actual graph effect and returned outcome, not an immediate provider fix or resource cap. See https://github.com/invertibleMatrix/filament/issues/3 and https://github.com/invertibleMatrix/filament/issues/5 and pinned routine/graph sources above. No global novelty or maintainer interest claim. Native Idea form verified unchanged; owner promotion reserved. Current source delta reviewed at 295100e9a0db7553475ea433532c8858dd9fa5e2: routine/guidance/packet constraints unchanged; graph-runner taskCheck and turnMode and read-only run_check tool extend task checking, not prospective adaptation; file/commit watcher changes address unresponsive drives. #6 reinforces strict same-Space privacy and no cross-project memory exposure. Historical research HEAD remains distinct from current review HEAD. No runtime tests run.
+- Prior published original: https://github.com/invertibleMatrix/filament/issues/8 (open); earlier exact payload and events unchanged. DRAFT refers only to this new research revision; no new external action.
+- Next action: Prepare a bounded native experiment only when separately authorized; no new outreach or code in this synchronization. Pin allowed target, evidence date and alternatives; record choice defer/retain/evaluate; apply a revision-checked graph commitment for a future provider compatibility evaluation; return acceptance and observed outcome to the decision actor.
